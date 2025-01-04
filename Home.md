@@ -24,3 +24,48 @@ entryCSN: 20250103131035.039478Z#000000#000#000000
 modifiersName: cn=admin,dc=ddbj,dc=nig,dc=ac,dc=jp
 modifyTimestamp: 20250103131035Z
 <pre>
+
+
+
+## LDIFファイル登録
+<pre>
+ldapadd -x -D dc=ddbj,dc=nig,dc=ac,dc=jp -W -f add_ou.ldif
+</pre>
+
+## LDIFファイル登録(ユーザ)
+<pre>
+add_ou.ldif  add_u11000.ldif  snap
+root@ubuntu02:~# cat add_u11000.ldif
+dn: cn=u11000,ou=accounts,dc=ddbj,dc=nig,dc=ac,dc=jp
+objectClass: posixGroup
+cn: u11000
+gidNumber: 11000
+
+dn: cn=u11000,ou=general_analysis,dc=ddbj,dc=nig,dc=ac,dc=jp
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+cn: Uchida Ryo
+sn: Uchida
+displayName: Uchida Ryo
+givenName: Ryo
+title: staff
+uid: u11000
+userPassword: {SSHA}8TAg5qKwfR9ufcuIvC6XTN+p2OyfF3Y2
+gidNumber: 11000
+homeDirectory: /home/u11000
+uidNumber: 11000
+gecos: Uchida Ryo
+loginShell: /bin/bash
+shadowExpire: -1
+shadowInactive: 99999
+shadowMax: 99999
+shadowMin: 0
+shadowWarning: 14
+</pre>
+
+<pre>
+ldapadd -x -D cn=admin,dc=ddbj,dc=nig,dc=ac,dc=jp -W -f add_u11000.ldif
+</pre>
+
+
