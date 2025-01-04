@@ -3,19 +3,13 @@ Welcome to the work wiki!
 # OpenLDAP基礎
 
 <pre>
-<html>
-<body>
-<!--StartFragment--><p style="box-sizing: inherit; margin: 0px; color: rgba(0, 0, 0, 0.82); font-family: -apple-system, BlinkMacSystemFont, &quot;Hiragino Kaku Gothic ProN&quot;, &quot;Hiragino Sans&quot;, Meiryo, sans-serif, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><code style="box-sizing: inherit; padding: 0.2em 0.4em; background: rgba(33, 90, 160, 0.07); font-size: 0.85em; border-radius: 4px; vertical-align: 0.08em; font-family: SFMono-Regular, Consolas, &quot;Liberation Mono&quot;, Menlo, monospace, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;, &quot;Segoe UI Symbol&quot;, &quot;Noto Color Emoji&quot;; -webkit-font-smoothing: antialiased;">ldapadd</code><span> </span>コマンドのオプションの意味は下表の通りです。</p>
+コマンドのオプションの意味は下表の通りです。
 オプション | 意味
 -- | --
 -x | 簡易認証を使用する
 -D | ディレクトリサーバーにバインドするDNを指定する
 -W | 簡易認証のパスワードをコマンドラインではなくプロンプトで入力する
 -f | エントリ情報の書かれているファイルを指定する
-
-<!--EndFragment-->
-</body>
-</html>
 </pre>
 
 
