@@ -4,7 +4,7 @@ Welcome to the work wiki!
 
 <pre>
 apt install slapd ldap-utils
-<pre>
+</pre>
 
 ## インストール終了後に sudo slapcat とコマンドを実行すると、次のような感じで自動設定されたベースDN等が確認できます。
 
