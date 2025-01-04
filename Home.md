@@ -7,7 +7,6 @@ apt install slapd ldap-utils
 <pre>
 
 ## インストール終了後に sudo slapcat とコマンドを実行すると、次のような感じで自動設定されたベースDN等が確認できます。
-
 <pre>
 root@ubuntu02:~# slapcat
 dn: dc=ddbj,dc=nig,dc=ac,dc=jp
@@ -24,7 +23,6 @@ entryCSN: 20250103131035.039478Z#000000#000#000000
 modifiersName: cn=admin,dc=ddbj,dc=nig,dc=ac,dc=jp
 modifyTimestamp: 20250103131035Z
 <pre>
-
 
 
 ## LDIFファイル登録
@@ -63,6 +61,7 @@ shadowMax: 99999
 shadowMin: 0
 shadowWarning: 14
 </pre>
+
 
 <pre>
 ldapadd -x -D cn=admin,dc=ddbj,dc=nig,dc=ac,dc=jp -W -f add_u11000.ldif
