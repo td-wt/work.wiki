@@ -7,6 +7,7 @@ apt install slapd ldap-utils
 <pre>
 
 ## インストール終了後に sudo slapcat とコマンドを実行すると、次のような感じで自動設定されたベースDN等が確認できます。
+
 <pre>
 root@ubuntu02:~# slapcat
 dn: dc=ddbj,dc=nig,dc=ac,dc=jp
