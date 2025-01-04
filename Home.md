@@ -3,7 +3,7 @@ Welcome to the work wiki!
 # OpenLDAP基礎
 
 <pre>
-コマンドのオプションの意味は下表の通りです。
+ldapaddコマンドのオプションの意味は下表の通りです。
 オプション | 意味
 -- | --
 -x | 簡易認証を使用する
